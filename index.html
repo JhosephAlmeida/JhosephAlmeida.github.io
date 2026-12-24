@@ -2,6 +2,8 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
+<!-- Trava de segurança: o navegador só carrega o que está nesta lista. Site ou serviço novo precisa ser liberado aqui. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: https://i.ytimg.com; media-src 'self'; frame-src https://www.youtube-nocookie.com https://player.vimeo.com https://www.tiktok.com; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jhoseph Almeida, editor de vídeo</title>
 <meta name="description" content="Seu vídeo vira um Reels pronto para postar.">
@@ -17,9 +19,6 @@
 <link rel="canonical" href="https://jhosephalmeida.github.io/">
 <meta name="theme-color" content="#040607">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%230f6b70'/%3E%3Cpath d='M12.5 9.5v13l10-6.5z' fill='%23e8edec'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Special+Gothic+Expanded+One&family=Special+Gothic:wght@400..700&display=swap">
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
@@ -56,6 +55,10 @@
 <footer class="rodape">
   <a class="botao" href="#contato">Contato</a>
   <a href="#topo">Voltar ao topo</a>
+  <details>
+    <summary>Privacidade</summary>
+    <p>Este site é meu, Jhoseph Almeida. Ele não usa cookies, não tem formulário e não acompanha o que você faz aqui. A hospedagem é do GitHub, que por segurança registra o IP de quem acessa. Se você me chamar no WhatsApp ou no Instagram, uso o que você me passar só para responder e combinar o trabalho. Se quiser que eu apague algo, é só pedir por lá.</p>
+  </details>
 </footer>
 
 <dialog id="player"><button type="button" id="fechar" aria-label="Fechar o vídeo"></button><div id="palco"></div></dialog>
