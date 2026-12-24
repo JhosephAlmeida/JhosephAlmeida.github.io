@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jhoseph Almeida, editor de vídeo</title>
+<meta name="description" content="Seu vídeo vira um Reels pronto para postar.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jhoseph Almeida, editor de vídeo">
+<meta property="og:description" content="Seu vídeo vira um Reels pronto para postar.">
+<meta property="og:url" content="https://jhosephalmeida.github.io/">
+<meta property="og:image" content="https://jhosephalmeida.github.io/videos/eu.jpg">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta name="twitter:card" content="summary">
+<meta property="og:locale" content="pt_BR">
+<link rel="canonical" href="https://jhosephalmeida.github.io/">
+<meta name="theme-color" content="#040607">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%230f6b70'/%3E%3Cpath d='M12.5 9.5v13l10-6.5z' fill='%23e8edec'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Special+Gothic+Expanded+One&family=Special+Gothic:wght@400..700&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header class="topo" id="topo">
+  <div class="foto" id="foto"></div>
+  <h1 id="nome">Jhoseph Almeida</h1>
+  <p>Seu vídeo vira um Reels pronto para postar.</p>
+  <a class="botao brilha" href="#portfolio">Ver portfólio</a>
+</header>
+
+<main>
+  <section class="cartao" id="sobre">
+    <h2>Sobre mim</h2>
+    <p id="texto-sobre"></p>
+  </section>
+
+  <section class="cartao" id="contato">
+    <h2>Contato</h2>
+    <div class="canais">
+      <a class="botao icone zap" id="whatsapp" href="https://wa.me/55SEUNUMERO" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="botao icone insta" id="instagram" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+      <a class="botao" id="tiktok" href="https://www.tiktok.com/" target="_blank" rel="noopener" hidden>TikTok</a>
+      <a class="botao" id="email" href="mailto:" hidden>E-mail</a>
+    </div>
+  </section>
+
+  <section class="cartao largo" id="portfolio">
+    <h2>Portfólio</h2>
+    <ul class="videos" id="videos"></ul>
+  </section>
+</main>
+
+<footer class="rodape">
+  <a class="botao" href="#contato">Contato</a>
+  <a href="#topo">Voltar ao topo</a>
+</footer>
+
+<dialog id="player"><button type="button" id="fechar" aria-label="Fechar o vídeo"></button><div id="palco"></div></dialog>
+
+<script src="dados.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

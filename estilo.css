@@ -1,0 +1,109 @@
+/* Para trocar a cor do site inteiro, mude só as três linhas de baixo. */
+:root {
+  --cor: #0f6b70;
+  --cor-escura: #08383d;
+  --brilho: #2fc4c4;
+
+  --fundo: #040607;
+  --cartao: #0b1012;
+  --vazio: #131c1e;   /* fundo do quadro enquanto o vídeo carrega */
+  --borda: #22302f;
+  --linha: #2f4446;
+  --texto: #e8edec;
+  --texto-2: #9fadae;
+
+  --fio: clamp(3.5rem, 9vh, 6rem);
+  --margem: 1rem;
+  --display: "Special Gothic Expanded One", "Arial Black", sans-serif;
+  --corpo: "Special Gothic", "Segoe UI", Arial, sans-serif;
+
+  --zap: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z'/%3E%3C/svg%3E");
+  --insta: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2'%3E%3Crect x='2.5' y='2.5' width='19' height='19' rx='5.5'/%3E%3Ccircle cx='12' cy='12' r='4.4'/%3E%3Ccircle cx='17.4' cy='6.6' r='1.1' fill='%23000' stroke='none'/%3E%3C/svg%3E");
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; padding: 0 var(--margem); background: var(--fundo); color: var(--texto-2);
+  font: 400 1.125rem/1.55 var(--corpo); text-align: center; color-scheme: dark;
+}
+/* forma de onda de voz, quase da cor do fundo e parada na tela */
+body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='720' height='420'%3E%3Cpath d='M6 99v222M18 112v196M30 84v251M42 131v158M54 113v193M66 129v163M78 145v130M90 118v185M102 137v146M114 107v207M126 126v167M138 127v166M150 117v186M162 116v188M174 167v87M186 184v53M198 198v24M210 202v16M222 203v14M234 204v12M246 192v36M258 187v46M270 153v115M282 157v105M294 157v105M306 158v104M318 154v111M330 142v136M342 165v90M354 149v122M366 136v147M378 132v156M390 103v214M402 118v185M414 107v207M426 89v242M438 52v316M450 85v250M462 111v198M474 117v186M486 144v131M498 165v90M510 161v98M522 165v90M534 172v75M546 158v105M558 154v112M570 142v135M582 153v114M594 176v69M606 178v65M618 201v19M630 204v12M642 203v15M654 201v17M666 182v56M678 173v75M690 126v168M702 96v229M714 89v241' stroke='%230d191b' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") center / 720px 420px repeat-x; }
+h1, h2, h3, p, ul { margin: 0; padding: 0; list-style: none; }
+h1, h2 { color: var(--texto); font: 400 clamp(2rem, 5vw, 3.25rem)/1.1 var(--display); letter-spacing: -.02em; text-wrap: balance; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--brilho); outline-offset: 4px; }
+
+/* ---------- topo ---------- */
+.topo { padding-top: clamp(3.5rem, 13vh, 8rem); }
+.foto { width: 8rem; height: 8rem; margin: 0 auto 1.4rem; overflow: hidden; border: 1px solid var(--linha); border-radius: 50%; background: var(--cartao); }
+.foto img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.topo p { margin: .9rem auto 2rem; max-width: 34rem; }
+
+.botao {
+  display: inline-flex; align-items: center; justify-content: center; gap: .6em; min-height: 3.25rem; padding: .6rem 1.6rem;
+  border: 1px solid var(--cor); border-radius: 2rem; background: var(--fundo); color: var(--texto);
+  font-weight: 600; line-height: 1.2; text-decoration: none; transition: background-color .15s, box-shadow .15s;
+}
+.botao:hover { background-color: var(--cor-escura); }
+.brilha { background: linear-gradient(200deg, var(--cor), var(--cor-escura)); box-shadow: 0 0 22px -2px var(--cor); }
+.brilha:hover { box-shadow: 0 0 30px 2px var(--cor); }
+.brilha::before { content: ""; width: .6em; height: .6em; margin-top: -.25em; border: solid currentColor; border-width: 0 2px 2px 0; rotate: 45deg; }
+.icone::before { content: ""; width: 1.2em; height: 1.2em; background: currentColor; -webkit-mask: var(--i) center / contain no-repeat; mask: var(--i) center / contain no-repeat; }
+.zap { --i: var(--zap); }
+.insta { --i: var(--insta); }
+
+/* ---------- cartões, ligados por um fio ---------- */
+.cartao {
+  position: relative; max-width: 44rem; margin: var(--fio) auto 0; padding: clamp(2rem, 5vw, 3rem) clamp(1.25rem, 5vw, 3.5rem);
+  border: 1px solid var(--borda); border-radius: 1.1rem; background: var(--cartao); scroll-margin-top: 1.5rem;
+}
+.cartao::before { content: ""; position: absolute; left: 50%; bottom: 100%; width: 1px; height: var(--fio); background: var(--linha); }
+.cartao h2 { font-size: clamp(1.625rem, 3.6vw, 2.25rem); }
+#texto-sobre { white-space: pre-line; max-width: 34rem; margin: 1rem auto 0; text-wrap: pretty; }
+.canais { display: flex; flex-wrap: wrap; justify-content: center; gap: .9rem; margin-top: 1.5rem; }
+
+/* ---------- vídeos ---------- */
+.largo { max-width: 52rem; }
+.videos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem 1.25rem; margin-top: 2rem; }
+.tela { position: relative; aspect-ratio: 9 / 16; overflow: hidden; border: 1px solid var(--borda); border-radius: .8rem; background: var(--vazio); }
+.tela img, .tela video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+h3 { margin-top: .7rem; color: var(--texto); font: 600 1.0625rem/1.3 var(--corpo); text-wrap: balance; }
+h3 small { display: block; color: var(--texto-2); font-size: 1rem; font-weight: 400; }
+.tocar { position: absolute; inset: 0; width: 100%; border: 0; background: none; cursor: pointer; }
+.tocar:focus-visible { outline-offset: -5px; }
+.tocar::after {
+  content: ""; position: absolute; right: .7rem; bottom: .7rem; width: 2.75rem; height: 2.75rem; border-radius: 50%;
+  background: rgb(4 6 7 / .8) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 6.5v11l9-5.5z' fill='%23e8edec'/%3E%3C/svg%3E") center / 70% no-repeat;
+}
+.tocar:hover::after { background-color: var(--cor); }
+
+/* ---------- rodapé ---------- */
+.rodape { display: flex; flex-direction: column; align-items: center; gap: .75rem; padding: 2.5rem 0 3rem; }
+.rodape > a:last-child { padding: .5rem 1rem; color: var(--texto-2); font-size: 1rem; text-underline-offset: .3em; }
+
+/* ---------- player ---------- */
+dialog { padding: 0; border: 0; border-radius: 1rem; overflow: hidden; background: #000; max-width: 100vw; max-height: 100dvh; }
+dialog::backdrop { background: rgb(0 0 0 / .88); }
+#palco video, #palco iframe { display: block; height: min(92dvh, 60rem); max-width: 100vw; aspect-ratio: 9 / 16; border: 0; }
+#fechar {
+  position: absolute; right: .7rem; top: .7rem; z-index: 1; width: 2.75rem; height: 2.75rem; border: 0; border-radius: 50%; cursor: pointer;
+  background: rgb(4 6 7 / .8) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 6l12 12M18 6L6 18' stroke='%23e8edec' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E") center / 58% no-repeat;
+}
+
+/* só no seu computador: o que ainda falta preencher no dados.js */
+.falta { outline: 1px dashed #e07ba8; outline-offset: 4px; }
+h1.falta, #texto-sobre.falta { width: fit-content; margin-inline: auto; }
+
+@media (max-width: 40rem) {
+  body { font-size: 1.0625rem; }
+  .largo { padding-inline: .9rem; }
+  .videos { grid-template-columns: 1fr 1fr; gap: 1.5rem .75rem; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* na abertura o fio desce do botão até o primeiro cartão */
+  .cartao:first-child::before { transform-origin: top; animation: descer .7s .25s cubic-bezier(.3, 0, .2, 1) backwards; }
+  @keyframes descer { from { scale: 1 0; } }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
